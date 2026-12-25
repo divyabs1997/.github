@@ -26,9 +26,9 @@ The proposed solution involves creating a custom, localized **Internal Developer
 
 ## Architecture diagram
 
-
-![[idp-architecture.png|900]]  
+![[idp-architecture.png|900]]
 ![](/asset/image/idp/idp-architecture.png)
+
 
 
 
